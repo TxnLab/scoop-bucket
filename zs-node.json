@@ -1,19 +1,19 @@
 {
-    "version": "0.40.0",
+    "version": "0.40.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/txnlab/zs-node/releases/download/v0.40.0/zs-node_0.40.0_windows_amd64.zip",
+            "url": "https://github.com/txnlab/zs-node/releases/download/v0.40.1/zs-node_0.40.1_windows_amd64.zip",
             "bin": [
                 "zs-node.exe"
             ],
-            "hash": "80506b5458b5a2732ba0b4fe0d07a56ecd59ae49cdf3732c709aeffeaf0646be"
+            "hash": "76fb2da10a1df95e21667f4de582d33022f211c1f1c085b3cf7d47180f1cc909"
         },
         "arm64": {
-            "url": "https://github.com/txnlab/zs-node/releases/download/v0.40.0/zs-node_0.40.0_windows_arm64.zip",
+            "url": "https://github.com/txnlab/zs-node/releases/download/v0.40.1/zs-node_0.40.1_windows_arm64.zip",
             "bin": [
                 "zs-node.exe"
             ],
-            "hash": "d3a55a539fc5a19e5bce5644e9cac0bf0144d384400095603bb3d3e3f6153d1f"
+            "hash": "fd872033fd6d02dbc6dec6927f99557ec8a18bf0d44ba5270889fa8f92ab8d9d"
         }
     },
     "homepage": "https://github.com/txnlab/zs-node",
