@@ -1,19 +1,19 @@
 {
-    "version": "0.41.2",
+    "version": "0.42.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/txnlab/zs-proxy/releases/download/v0.41.2/zs-proxy_0.41.2_windows_amd64.zip",
+            "url": "https://github.com/txnlab/zs-proxy/releases/download/v0.42.0/zs-proxy_0.42.0_windows_amd64.zip",
             "bin": [
                 "zs-proxy.exe"
             ],
-            "hash": "b2c770125db9723fb7ec18d8439db811e60ad6dcc427e4e0295531439cb5da2c"
+            "hash": "d9c7771c03e5f39afc1ab7dfdcceb7c2b92f0dcac9bbe351ea3215b436ad8402"
         },
         "arm64": {
-            "url": "https://github.com/txnlab/zs-proxy/releases/download/v0.41.2/zs-proxy_0.41.2_windows_arm64.zip",
+            "url": "https://github.com/txnlab/zs-proxy/releases/download/v0.42.0/zs-proxy_0.42.0_windows_arm64.zip",
             "bin": [
                 "zs-proxy.exe"
             ],
-            "hash": "bf1248530682a190220ab8b16c5e30bbd08c8d44e6bb47da93d7410788469ee6"
+            "hash": "4ecead3b800761dfdb8aed5d23002e22cf7c4ec5fffd2f6d7c717a5329ce13df"
         }
     },
     "homepage": "https://github.com/txnlab/zs-proxy",
